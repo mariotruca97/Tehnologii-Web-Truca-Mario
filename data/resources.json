@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Biblioteca Centrala",
+    "type": "studiu",
+    "location": "Corp A",
+    "program": "08:00 - 20:00",
+    "tags": ["carti", "liniste", "calculatoare"]
+  },
+  {
+    "name": "Cantina Studenteasca",
+    "type": "mancare",
+    "location": "Corp B",
+    "program": "12:00 - 16:00",
+    "tags": ["meniul zilei", "ieftin"]
+  }
+]

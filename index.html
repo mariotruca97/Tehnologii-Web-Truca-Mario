@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Campus Info Hub</title>
+</head>
+<body>
+    <h1>Campus Info Hub</h1>
+    <nav>
+        <a href="index.html">Home</a> | 
+        <a href="pages/biblioteca.html">Biblioteca</a> | 
+        <a href="pages/cantina.html">Cantina</a> | 
+        <a href="https://ro.wikipedia.org">Wiki (Absolute URL)</a>
+    </nav>
+
+    <h2>Toate resursele</h2>
+    <ul id="lista-resurse"></ul>
+
+    <h2>Locuri pentru studiu</h2>
+    <ul id="lista-studiu"></ul>
+
+    <h2>Toate categoriile (tags)</h2>
+    <ul id="lista-taguri"></ul>
+
+    <script>
+        fetch('data/resources.json')
+            .then(r => r.json())
+            .then(data => {
+                const lista = document.getElementById('lista-resurse');
+                const studiu = document.getElementById('lista-studiu');
+                const taguri = document.getElementById('lista-taguri');
+                let allTags = [];
+
+                data.forEach(item => {
+                    lista.innerHTML += `<li>${item.name} - ${item.location} (${item.program})</li>`;
+
+                    if (item.type === 'studiu') {
+                        studiu.innerHTML += `<li>${item.name}</li>`;
+                    }
+
+                    item.tags.forEach(tag => {
+                        if (!allTags.includes(tag)) {
+                            allTags.push(tag);
+                        }
+                    });
+                });
+
+                allTags.forEach(tag => {
+                    taguri.innerHTML += `<li>${tag}</li>`;
+                });
+            });
+    </script>
+</body>
+</html>

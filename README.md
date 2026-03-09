@@ -1,1 +1,4 @@
-# Tehnologii-Web-Truca-Mario
+1. O resursă în aplicație reprezintă o locație sau un serviciu fizic din campus (ex: o clădire, o sală de lectură), având detalii precum nume, tip, locație și program.
+2. Exemplu URI: `https://ro.wikipedia.org`. Componente: `https` este schema (protocolul), iar `ro.wikipedia.org` este host-ul (domeniul).
+3. Părțile statice sunt structura paginilor HTML (`biblioteca.html`, `cantina.html`) și fișierul `resources.json`. Partea dinamică este reprezentată de listele generate în `index.html` cu ajutorul JavaScript, care preiau și afișează datele.
+4. Aplicația este hibridă (ambele). Este document-centrică deoarece oferă pagini HTML statice pentru navigare, dar și interactivă deoarece procesează și injectează dinamic informații pe pagina principală folosind date externe (JSON).
